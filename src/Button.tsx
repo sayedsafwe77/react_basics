@@ -1,4 +1,5 @@
-type ButtonProps = {text: string,handler: () => void};
+import type { ButtonProps } from "./types/basic";
+
 function Button({text,handler}: ButtonProps){
     return (
         <>
