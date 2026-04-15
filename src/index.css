@@ -1,0 +1,33 @@
+.flex {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.flex-item {
+  width: 20%;
+  /* height: 100px; */
+  background-color: #ccc;
+  border: 1px solid #626262;
+  border-radius: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  flex-shrink: 0;
+}
+.pagination-links {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+  margin-bottom: 4rem;
+}
+.pagination-link {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
