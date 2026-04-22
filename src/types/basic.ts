@@ -8,6 +8,12 @@ interface PaginationProps{
     page: number;
     handler: (e: React.MouseEvent<HTMLButtonElement>) => void;
 }
+interface Todo{
+    id: number;
+    completed: boolean;
+    todo: string;
+    userId: number;
+}
 type ButtonProps = {text: string,handler: () => void};
 
-export type {PostInterface,PaginationProps,ButtonProps};
+export type {PostInterface,PaginationProps,ButtonProps,Todo};

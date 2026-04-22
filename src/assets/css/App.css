@@ -197,6 +197,16 @@ a {
   gap: var(--space-3);
   color: var(--color-text-soft);
 }
+.active {
+  color: #007bff !important;
+}
+.todo-list {
+  text-align: center;
+}
+.todo-link:hover {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}
 
 @media (max-width: 860px) {
   .nav-list {

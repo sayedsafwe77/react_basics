@@ -1,8 +1,18 @@
-import '../assets/css/hero.css';
-function Hero(){
-    return (
-        <>
-            <section id="home" className="hero section">
+import "../assets/css/hero.css";
+import Heading from "./Heading";
+import Section from "./Section";
+function Hero({ id }) {
+  return (
+    <>
+      <Section>
+        <Heading level={1}>Title</Heading>
+        <Heading level={2}>Heading</Heading>
+        <Heading level={3}>Sub-heading</Heading>
+        <Heading level={4}>Sub-sub-heading</Heading>
+        <Heading level={5}>Sub-sub-sub-heading</Heading>
+        <Heading level={6}>Sub-sub-sub-sub-heading</Heading>
+      </Section>
+      {/* <section id="home" className="hero section">
                 <div className="container hero-layout">
                 <div className="hero-content">
                     <span className="badge">Digital Product Agency</span>
@@ -45,8 +55,8 @@ function Hero(){
                     </ul>
                 </aside>
                 </div>
-            </section>
-        </>
-    )
+            </section> */}
+    </>
+  );
 }
 export default Hero;
