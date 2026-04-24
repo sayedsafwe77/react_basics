@@ -1,14 +1,10 @@
 import { useEffect, useState } from "react";
 import type { Todo } from "../../types/basic";
-import { Link } from "react-router";
+import { Link, useLoaderData } from "react-router";
 
 export default function Index() {
-  const [todos, setTodos] = useState<Todo[]>([]);
-  useEffect(() => {
-    fetch("https://dummyjson.com/todos")
-      .then((res) => res.json())
-      .then((data) => setTodos(data.todos));
-  }, []);
+  const { todos } = useLoaderData<{ todos: Todo[] }>();
+
   return (
     <>
       <div className="todo-list">
@@ -16,10 +12,7 @@ export default function Index() {
         <ul>
           {todos.map((todo) => (
             <li key={todo.id}>
-              <Link
-                className="todo-link"
-                to={`/todo/show/${todo.id}/${todo.userId}`}
-              >
+              <Link className="todo-link" to={`/todo/${todo.id}`}>
                 {todo.todo}
               </Link>
             </li>

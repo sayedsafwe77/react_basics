@@ -1,14 +1,12 @@
 import { createRoot } from "react-dom/client";
-// import './index.css'
 import "./assets/css/App.css";
-import Home from "./pages/Home.tsx";
-import App from "./App.tsx";
-import { BrowserRouter } from "react-router";
+import { RouterProvider } from "react-router";
+import router from "./router.ts";
 
 createRoot(document.getElementById("root")!).render(
   // <StrictMode>
-  <BrowserRouter>
-    <App />
-  </BrowserRouter>
+  // <BrowserRouter>
+  <RouterProvider router={router} />
+  // </BrowserRouter>
   // </StrictMode>,
 );
